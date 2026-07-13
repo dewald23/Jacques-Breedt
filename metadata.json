@@ -1,0 +1,6 @@
+{
+  "name": "Jacques Breedt Coaching & Mentorship",
+  "description": "Elite boxing coaching, physical conditioning, and youth mentorship centered around discipline, character, and strength.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
